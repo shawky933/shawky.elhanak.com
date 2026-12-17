@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shawky Elhanak · Software engineer building with Claude Code</title>
-<meta name="claude:search" content="Personal website of a software engineer, dark theme with warm orange to pink glow. An animated terminal shows a coding-agent run, followed by stats, an animated five-step pipeline, a featured workout app with a phone mock-up, a work timeline, upcoming articles and a gradient contact band. Portfolio, developer landing page.">
+<meta name="claude:search" content="Personal website of a software engineer, dark theme with warm orange to pink glow. An animated terminal shows a coding-agent run, followed by stats, an animated five-step pipeline, a featured workout app with a phone showing a real app screenshot, a work timeline, upcoming articles and a gradient contact band. Portfolio, developer landing page.">
 <meta name="description" content="Senior iOS engineer who builds apps end to end with Claude Code, test first. Open to freelance contracts and full-time roles.">
 <meta property="og:title" content="Shawky Elhanak">
 <meta property="og:description" content="I build apps end to end with Claude Code, test first.">
@@ -75,15 +75,8 @@
       <ul class="chips"><li>Swift 6</li><li>SwiftUI</li><li>SwiftData</li><li>Clean architecture</li><li>TDD</li><li>Claude Code</li></ul>
     </div>
     <div class="rv">
-      <div class="phone" aria-label="Illustration of a workout screen"><div class="screen">
-        <h4>Push day</h4>
-        <div class="set done"><span>Bench press</span><b>4 × 8</b></div>
-        <div class="set done"><span>Overhead press</span><b>3 × 10</b></div>
-        <div class="set"><span>Incline dumbbell</span><b>3 × 12</b></div>
-        <div class="set"><span>Dips</span><b>3 × 12</b></div>
-        <div class="timer"><small>Rest</small><span id="rest">1:30</span></div>
-      </div></div>
-      <p class="note" style="text-align:center">Illustration</p>
+      <div class="phone"><div class="screen shot"><img src="gym-notes.webp" width="400" height="816" loading="lazy" decoding="async" alt="Gym Notes during a workout: a rest timer counting down, a note on today's leg press, and the next set planned at 25 kg for 15 reps"></div></div>
+      <p class="note" style="text-align:center">Gym Notes in TestFlight</p>
     </div>
   </div>
 </section>
@@ -156,8 +149,6 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 
 document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}));
 
-const rest=document.getElementById('rest');let s=90;
-if(!still)setInterval(()=>{s=s>0?s-1:90;rest.textContent=Math.floor(s/60)+':'+String(s%60).padStart(2,'0')},1000);
 }
 </script>
 </body>
