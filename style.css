@@ -122,6 +122,19 @@ footer a{color:var(--mut)}
 /* writing page */
 .page-head{padding:clamp(56px,9vw,110px) 0 40px}
 
+/* article */
+.post{max-width:700px;margin:0 auto;padding:clamp(40px,7vw,80px) 0 40px;font-size:1.08rem;line-height:1.7}
+.post h1{font-size:clamp(2rem,4.6vw,3rem);line-height:1.1}
+.post h2{font-size:clamp(1.45rem,2.6vw,1.8rem);line-height:1.2;margin:2.6rem 0 .8rem}
+.post p{margin:0 0 1.2rem}.post .kicker a{text-decoration:none}
+.post .when{color:var(--mut);font-size:.95rem;margin-bottom:2.2rem}
+.post figure{margin:2rem 0;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.post figure svg{display:block;width:100%;height:auto;font-family:Inter,-apple-system,sans-serif}
+.post pre{overflow-x:auto;background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:0 0 1.2rem;font-size:.9rem;line-height:1.6}
+.post pre b{color:#ffb08a;font-weight:500}
+.post p code{font-size:.9em;background:rgba(255,255,255,.07);border-radius:6px;padding:.1em .35em}
+a.card{text-decoration:none;display:block}
+
 @media (max-width:900px){
  .hero,.feature,.two{grid-template-columns:minmax(0,1fr)}
  .term{transform:none}
