@@ -22,7 +22,7 @@ header.site{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);backgrou
 header.site .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
 .logo{font-weight:700;font-size:1.1rem;text-decoration:none;display:flex;align-items:center;gap:.6rem}
 .logo i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--hot),var(--pink));display:grid;place-items:center;font-style:normal;font-size:.8rem;color:#fff;box-shadow:0 0 24px rgba(255,80,80,.45)}
-nav a{color:var(--mut);text-decoration:none;margin-left:1.5rem;font-size:.95rem;transition:color .2s}
+nav a{white-space:nowrap;color:var(--mut);text-decoration:none;margin-left:1.5rem;font-size:.95rem;transition:color .2s}
 nav a:hover{color:var(--ink)}
 
 /* hero */
@@ -50,7 +50,7 @@ h1{font-size:clamp(2.4rem,5.6vw,4.2rem);line-height:1.02;margin:0 0 1.3rem;font-
 .log .p{color:var(--hot)}.log .ok{color:var(--pass)}.log .no{color:var(--fail)}.log .d{color:#6d7483}.log .h{color:#fff;font-weight:600}
 .cur{display:inline-block;width:8px;height:1.1em;vertical-align:-3px;background:var(--hot);animation:blink 1s steps(1) infinite}
 @keyframes blink{50%{opacity:0}}
-.note{font-size:.78rem;color:#6d7483;margin:.7rem 0 0;text-align:right}
+.note{font-size:.78rem;color:#8b92a0;margin:.7rem 0 0;text-align:right}
 
 /* sections */
 section{padding:clamp(64px,9vw,120px) 0 0}
@@ -114,7 +114,7 @@ h2{font-size:clamp(1.9rem,3.8vw,2.9rem);line-height:1.05;margin:0 0 1rem;font-we
 .cta .btn.ghost{background:rgba(255,255,255,.14);color:#fff}
 .cta .mail{display:block;margin-top:1rem;opacity:.85;font-size:.9rem}
 .cta.small{max-width:700px;margin:24px auto 0;padding:clamp(28px,5vw,40px)}.cta.small h2{font-size:1.6rem;line-height:1.2}
-footer{padding:48px 0;color:#6d7483;font-size:.88rem}
+footer{padding:48px 0;color:#8b92a0;font-size:.88rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 footer a{color:var(--mut)}
 
@@ -149,5 +149,7 @@ a.card{text-decoration:none;display:block}
  .cards{grid-template-columns:minmax(0,1fr)}
  nav a{margin-left:1rem}
 }
-@media (max-width:420px){nav a:not(:last-child){display:none}}
+#writing .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:900px){#writing .cards{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:660px){.hero>div:last-child{display:none}nav a:nth-last-child(n+3){display:none}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
