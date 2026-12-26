@@ -1,3 +1,5 @@
+@font-face{font-family:"Inter";src:url("/fonts/inter.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Space Grotesk";src:url("/fonts/space-grotesk.woff2") format("woff2");font-weight:300 700;font-display:swap}
 :root{color-scheme:dark;--bg:#0b0d12;--bg2:#11141b;--ink:#eef0f4;--mut:#9aa1ad;--line:#232733;--hot:#ff6a2b;--pink:#ff2e7e;--pass:#3ddc97;--fail:#ff5468;--max:1180px}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -111,6 +113,7 @@ h2{font-size:clamp(1.9rem,3.8vw,2.9rem);line-height:1.05;margin:0 0 1rem;font-we
 .cta .btn{background:#fff;color:#14161c;border:0}
 .cta .btn.ghost{background:rgba(255,255,255,.14);color:#fff}
 .cta .mail{display:block;margin-top:1rem;opacity:.85;font-size:.9rem}
+.cta.small{max-width:700px;margin:24px auto 0;padding:clamp(28px,5vw,40px)}.cta.small h2{font-size:1.6rem;line-height:1.2}
 footer{padding:48px 0;color:#6d7483;font-size:.88rem}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem}
 footer a{color:var(--mut)}
