@@ -19,7 +19,7 @@
 <link rel="canonical" href="https://shawky.elhanak.com/">
 <link rel="preload" href="/fonts/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="stylesheet" href="style.css?v=7">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" href="/favicon.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/favicon.png">
@@ -108,13 +108,7 @@
       <a class="btn" href="/shawky-elhanak-cv.pdf">Download CV</a>
     </div>
   </div>
-  <div>
-    <div class="term" aria-label="Illustration of one agent run">
-      <div class="bar"><span></span><span></span><span></span><em>claude · gym-notes</em></div>
-      <div class="log" id="log"></div>
-    </div>
-    <p class="note">A simplified illustration of one step</p>
-  </div>
+  <div class="me"><img src="shawky.webp" width="880" height="1100" fetchpriority="high" alt="Shawky Elhanak smiling, with mountains behind him at sunset"></div>
 </div>
 
 <section id="help">
@@ -160,9 +154,20 @@
 </section>
 
 <section id="method">
-  <p class="kicker">The method</p>
-  <h2 class="rv">Agents write code fast. The setup decides if it's the right code.</h2>
-  <p class="sub rv">This is how one feature goes from an idea to a merged pull request in Gym Notes.</p>
+  <div class="feature mhead">
+    <div>
+      <p class="kicker">The method</p>
+      <h2 class="rv">Agents write code fast. The setup decides if it's the right code.</h2>
+      <p class="sub rv">This is how one feature goes from an idea to a merged pull request in Gym Notes.</p>
+    </div>
+    <div class="run">
+      <div class="term" aria-label="Illustration of one agent run">
+        <div class="bar"><span></span><span></span><span></span><em>claude · gym-notes</em></div>
+        <div class="log" id="log"></div>
+      </div>
+      <p class="note">A simplified illustration of one step</p>
+    </div>
+  </div>
   <ol class="flow rv">
     <li><div class="dot">1</div><div><h3>Card</h3><p>Every feature starts as a short card.</p></div></li>
     <li><div class="dot">2</div><div><h3>Steps</h3><p>Split into small steps. Product and architecture choices come to me as questions.</p></div></li>
