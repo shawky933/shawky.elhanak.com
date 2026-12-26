@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Shawky Elhanak · Software engineer building with Claude Code</title>
-<meta name="claude:search" content="Personal website of a software engineer, dark theme with warm orange to pink glow. An animated terminal shows a coding-agent run, followed by stats, an animated five-step pipeline, a featured workout app with a phone showing a real app screenshot, a work timeline, upcoming articles and a gradient contact band. Portfolio, developer landing page.">
+<meta name="claude:search" content="Personal website of a software engineer, dark theme with warm orange to pink glow. An animated terminal shows a coding-agent run, followed by an animated five-step pipeline, a featured workout app with a phone showing a real app screenshot, a work timeline, upcoming articles and a gradient contact band. Portfolio, developer landing page.">
 <meta name="description" content="Senior iOS engineer who builds apps end to end with Claude Code, test first. Open to freelance contracts and full-time roles.">
 <meta property="og:title" content="Shawky Elhanak">
 <meta property="og:description" content="I build apps end to end with Claude Code, test first.">
@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%23ff6a2b'/%3E%3Cstop offset='1' stop-color='%23ff2e7e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='21.5' font-family='Arial' font-weight='700' font-size='14' fill='white' text-anchor='middle'%3ESE%3C/text%3E%3C/svg%3E">
 </head>
 <body>
@@ -44,13 +44,6 @@
     </div>
     <p class="note">A simplified illustration of one step</p>
   </div>
-</div>
-
-<div class="stats rv">
-  <div class="stat"><div class="num" data-to="130" data-suf="+">130+</div><p>merged pull requests</p></div>
-  <div class="stat"><div class="num" data-to="1600" data-suf="+">1,600+</div><p>tests on main</p></div>
-  <div class="stat"><div class="num" data-to="3700" data-suf="+">3,700+</div><p>commits since March 2025</p></div>
-  <div class="stat"><div class="num" data-to="10" data-pre="~">~10</div><p>years shipping iOS apps</p></div>
 </div>
 
 <section id="method">
@@ -143,8 +136,7 @@ const log=document.getElementById('log');
 if(still){log.innerHTML=lines.map(l=>l[0]).join('\n')}else{
  let i=0;const step=()=>{log.innerHTML=lines.slice(0,i).map(l=>l[0]).join('\n')+(i?'\n':'')+'<span class="cur"></span>';if(i<lines.length){const d=lines[i][1]||400;i++;setTimeout(step,d)}else setTimeout(()=>{i=0;step()},5000)};step()}
 
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);
- e.target.querySelectorAll('[data-to]').forEach(n=>{if(still)return;const to=+n.dataset.to,pre=n.dataset.pre||'',suf=n.dataset.suf||'',t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1400),v=Math.round(to*(1-Math.pow(1-k,3)));n.textContent=pre+v.toLocaleString('en-US')+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})}),{threshold:.15});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;e.target.classList.add('in');io.unobserve(e.target);}),{threshold:.15});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 
 document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--x',e.clientX-r.left+'px');c.style.setProperty('--y',e.clientY-r.top+'px')}));
