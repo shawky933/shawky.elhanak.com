@@ -20,8 +20,7 @@ a{color:inherit}
 /* header */
 header.site{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(11,13,18,.6);border-bottom:1px solid rgba(255,255,255,.06)}
 header.site .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
-.logo{font-weight:700;font-size:1.1rem;text-decoration:none;display:flex;align-items:center;gap:.6rem}
-.logo i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--hot),var(--pink));display:grid;place-items:center;font-style:normal;font-size:.8rem;color:#fff;box-shadow:0 0 24px rgba(255,80,80,.45)}
+.logo{font-weight:700;font-size:1.1rem;text-decoration:none}
 nav a{white-space:nowrap;color:var(--mut);text-decoration:none;margin-left:1.5rem;font-size:.95rem;transition:color .2s}
 nav a:hover{color:var(--ink)}
 
